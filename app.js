@@ -61,6 +61,126 @@ const demoDestinations = [
             "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=400&q=80"
         ]
     }
+        {
+        name: "Wayanad",
+        country: "India",
+        img: "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=800&q=80",
+        tags: ["Nature", "Adventure", "Greenery"],
+        rating: 4.6,
+        reviews: 900,
+        hotels: [
+            { name: "Wildflower Resort", stars: 4, price: "₹3500/night", desc: "Stay amid tea estates." },
+            { name: "Vythiri Village", stars: 5, price: "₹6500/night", desc: "Luxury forest resort." }
+        ],
+        places: [
+            { name: "Edakkal Caves", icon: "🗻" },
+            { name: "Banasura Sagar Dam", icon: "🏞️" }
+        ],
+        seasons: [
+            { name: "Monsoon", desc: "Lush greenery, waterfalls.", icon: "🌧️" },
+            { name: "Winter", desc: "Cool, pleasant weather.", icon: "❄️" }
+        ],
+        gallery: [
+            "https://images.unsplash.com/photo-1482062364825-616fd23b8fc1?w=400&q=80",
+            "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=400&q=80"
+        ]
+    },
+    {
+        name: "Munnar",
+        country: "India",
+        img: "https://images.unsplash.com/photo-1465101178521-c1a9136a3f18?w=800&q=80",
+        tags: ["Hill Station", "Tea", "Romantic"],
+        rating: 4.7,
+        reviews: 1021,
+        hotels: [
+            { name: "Tea County", stars: 4, price: "₹4000/night", desc: "Beautiful views, top facilities." },
+            { name: "Windermere Estate", stars: 5, price: "₹7000/night", desc: "Premium tea estate stay." }
+        ],
+        places: [
+            { name: "Tea Gardens", icon: "🌱" },
+            { name: "Eravikulam National Park", icon: "🦌" }
+        ],
+        seasons: [
+            { name: "Summer", desc: "Escape the heat.", icon: "☀️" },
+            { name: "Winter", desc: "Foggy, chill mornings.", icon: "❄️" }
+        ],
+        gallery: [
+            "https://images.unsplash.com/photo-1465101178521-c1a9136a3f18?w=400&q=80",
+            "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?w=400&q=80"
+        ]
+    },
+    {
+        name: "Kochi",
+        country: "India",
+        img: "https://images.unsplash.com/photo-1533106418989-88406c7bfa8a?w=800&q=80",
+        tags: ["City", "Culture", "Sea"],
+        rating: 4.5,
+        reviews: 765,
+        hotels: [
+            { name: "Brunton Boatyard", stars: 5, price: "₹8000/night", desc: "Luxury heritage by the sea." },
+            { name: "Taj Malabar Resort", stars: 4, price: "₹6000/night", desc: "Island hotel with views." }
+        ],
+        places: [
+            { name: "Fort Kochi", icon: "🏰" },
+            { name: "Chinese Fishing Nets", icon: "🎣" }
+        ],
+        seasons: [
+            { name: "Winter", desc: "Best for festivals.", icon: "🎉" },
+            { name: "Monsoon", desc: "Romantic rains.", icon: "🌧️" }
+        ],
+        gallery: [
+            "https://images.unsplash.com/photo-1533106418989-88406c7bfa8a?w=400&q=80",
+            "https://images.unsplash.com/photo-1543340713-3b8b7b5d4ab2?w=400&q=80"
+        ]
+    },
+    {
+        name: "Kerala Backwaters",
+        country: "India",
+        img: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80",
+        tags: ["Water", "Relax", "Nature"],
+        rating: 4.8,
+        reviews: 1100,
+        hotels: [
+            { name: "Lake Palace Resort", stars: 5, price: "₹9000/night", desc: "Houseboat stay." },
+            { name: "Punnamada Resort", stars: 4, price: "₹5000/night", desc: "Traditional waterfront." }
+        ],
+        places: [
+            { name: "Alleppey", icon: "🚤" },
+            { name: "Kumarakom", icon: "🦆" }
+        ],
+        seasons: [
+            { name: "Winter", desc: "Best weather for houseboats.", icon: "❄️" },
+            { name: "Monsoon", desc: "Magical water levels.", icon: "🌧️" }
+        ],
+        gallery: [
+            "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&q=80",
+            "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=400&q=80"
+        ]
+    },
+    {
+        name: "Jammu & Kashmir",
+        country: "India",
+        img: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=800&q=80",
+        tags: ["Mountains", "Snow", "Paradise"],
+        rating: 4.9,
+        reviews: 1345,
+        hotels: [
+            { name: "The Khyber Himalayan Resort", stars: 5, price: "₹12000/night", desc: "Luxury in Gulmarg." },
+            { name: "Vivanta Dal View", stars: 4, price: "₹9500/night", desc: "Dal Lake panorama." }
+        ],
+        places: [
+            { name: "Gulmarg", icon: "🏔️" },
+            { name: "Srinagar", icon: "🏞️" }
+        ],
+        seasons: [
+            { name: "Winter", desc: "Snow sports, white landscapes.", icon: "❄️" },
+            { name: "Spring", desc: "Tulip gardens, pleasant climate.", icon: "🌷" }
+        ],
+        gallery: [
+            "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=400&q=80",
+            "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&q=80"
+        ]
+    }
 ];
 
 // Utility: Render destinations
