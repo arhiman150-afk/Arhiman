@@ -1,4 +1,4 @@
-/* Main CSS for WanderGuide - Enhanced with Animated Modal, Animated Login BG, and More Visible Login UI */
+m/* Main CSS for WanderGuide - Enhanced with Animated Modal, Animated Login BG, and More Visible Login UI */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background: #f8f9fa;
@@ -19,6 +19,33 @@ body {
     background: linear-gradient(115deg, #667eea 0%, #764ba2 100%);
     opacity: 0.15;
     animation: loginBG 8s linear infinite;
+}
+.nav-right {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    position: relative;
+    z-index: 1100;
+    /* Add this for spacing and wrapping */
+    flex-wrap: wrap;
+    margin-right: 2.5vw; /* Move buttons away from the edge */
+}
+
+.btn {
+    min-width: 110px; /* Ensures button width stays readable */
+    box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+    .nav-right {
+        flex-direction: column;
+        gap: 0.5rem;
+        margin-right: 0;
+        align-items: flex-end;
+    }
+    .btn {
+        min-width: 90px;
+    }
 }
 @keyframes loginBG {
     0% {background-position: 0% 50%;}
