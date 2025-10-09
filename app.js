@@ -18,7 +18,7 @@ const demoDestinations = [
     {
         name: "Paris",
         country: "France",
-        img: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80",
+        img: "https://images.unsplash.com/photo-1464983953574-0892a716854b?w=800&q=80", // Eiffel Tower view
         tags: ["Romantic", "Art", "Food"],
         rating: 4.8,
         reviews: 1521,
@@ -34,14 +34,14 @@ const demoDestinations = [
             { name: "Summer", desc: "Festivals & lively streets.", icon: "☀️" }
         ],
         gallery: [
-            "https://images.unsplash.com/photo-1543340713-3b8b7b5d4ab2?w=400&q=80",
+            "https://images.unsplash.com/photo-1464983953574-0892a716854b?w=400&q=80", // Eiffel Tower
             "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?w=400&q=80"
         ]
     },
     {
         name: "Tokyo",
         country: "Japan",
-        img: "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=800&q=80",
+        img: "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=800&q=80", // Tokyo city view
         tags: ["Modern", "Culture", "Technology"],
         rating: 4.7,
         reviews: 1280,
@@ -57,14 +57,14 @@ const demoDestinations = [
             { name: "Autumn", desc: "Colorful leaves.", icon: "🍁" }
         ],
         gallery: [
-            "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&q=80",
-            "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=400&q=80"
+            "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=400&q=80",
+            "https://images.unsplash.com/photo-1526470608268-f674ce90ebd4?w=400&q=80" // Cherry blossom
         ]
     },
     {
         name: "Wayanad",
         country: "India",
-        img: "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=800&q=80",
+        img: "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=800&q=80", // Natural area view
         tags: ["Nature", "Adventure", "Greenery"],
         rating: 4.6,
         reviews: 900,
@@ -81,14 +81,14 @@ const demoDestinations = [
             { name: "Winter", desc: "Cool, pleasant weather.", icon: "❄️" }
         ],
         gallery: [
-            "https://images.unsplash.com/photo-1482062364825-616fd23b8fc1?w=400&q=80",
-            "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=400&q=80"
+            "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=400&q=80",
+            "https://images.unsplash.com/photo-1465101178521-c1a9136a3f18?w=400&q=80"
         ]
     },
     {
         name: "Munnar",
         country: "India",
-        img: "https://images.unsplash.com/photo-1465101178521-c1a9136a3f18?w=800&q=80",
+        img: "https://images.unsplash.com/photo-1465101178521-c1a9136a3f18?w=800&q=80", // Tea plantations
         tags: ["Hill Station", "Tea", "Romantic"],
         rating: 4.7,
         reviews: 1021,
@@ -105,14 +105,14 @@ const demoDestinations = [
             { name: "Winter", desc: "Foggy, chill mornings.", icon: "❄️" }
         ],
         gallery: [
-            "https://images.unsplash.com/photo-1465101178521-c1a9136a3f18?w=400&q=80",
+            "https://images.unsplash.com/photo-1465101178521-c1a9136a3f18?w=400&q=80", // Tea plantation
             "https://images.unsplash.com/photo-1519125323398-675f0ddb6308?w=400&q=80"
         ]
     },
     {
         name: "Kochi",
         country: "India",
-        img: "https://images.unsplash.com/photo-1533106418989-88406c7bfa8a?w=800&q=80",
+        img: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80", // Water/boats/Chinese nets
         tags: ["City", "Culture", "Sea"],
         rating: 4.5,
         reviews: 765,
@@ -129,14 +129,14 @@ const demoDestinations = [
             { name: "Monsoon", desc: "Romantic rains.", icon: "🌧️" }
         ],
         gallery: [
-            "https://images.unsplash.com/photo-1533106418989-88406c7bfa8a?w=400&q=80",
-            "https://images.unsplash.com/photo-1543340713-3b8b7b5d4ab2?w=400&q=80"
+            "https://images.unsplash.com/photo-1533106418989-88406c7bfa8a?w=400&q=80", // Cochin water
+            "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&q=80" // Chinese nets
         ]
     },
     {
         name: "Kerala Backwaters",
         country: "India",
-        img: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80",
+        img: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80",
         tags: ["Water", "Relax", "Nature"],
         rating: 4.8,
         reviews: 1100,
@@ -178,7 +178,7 @@ const demoDestinations = [
         ],
         gallery: [
             "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=400&q=80",
-            "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&q=80"
+            "https://images.unsplash.com/photo-1465101178521-c1a9136a3f18?w=400&q=80"
         ]
     }
 ];
@@ -412,7 +412,9 @@ function updateUserUI() {
         signupBtn.style.display = "none";
         document.getElementById("logout-btn").style.display = "inline-block";
     } else {
-        document.getElementById("user-section").style.display = "none";
+        document.getElementById("user-section").style.display = "flex";
+        document.getElementById("user-greeting").textContent = "";
+        document.getElementById("user-avatar").textContent = "";
         loginBtn.style.display = "inline-block";
         signupBtn.style.display = "inline-block";
         document.getElementById("logout-btn").style.display = "none";
