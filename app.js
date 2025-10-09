@@ -60,8 +60,8 @@ const demoDestinations = [
             "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&q=80",
             "https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=400&q=80"
         ]
-    }
-        {
+    },
+    {
         name: "Wayanad",
         country: "India",
         img: "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=800&q=80",
